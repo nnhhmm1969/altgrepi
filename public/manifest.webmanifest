@@ -1,0 +1,20 @@
+{
+  "name": "Altgrepi PDF AI",
+  "short_name": "PDF AI",
+  "description": "تطبيق عربي للإجابة من ملفات PDF دون اتصال.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/altgrepi/",
+  "scope": "/altgrepi/",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "/altgrepi/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

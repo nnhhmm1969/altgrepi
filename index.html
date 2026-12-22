@@ -1,82 +1,16 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="theme-color" content="#10131b">
-    <meta name="description" content="جهّز منشوراتك واحفظها وشاركها من هاتفك.">
-    <link rel="manifest" href="./manifest.webmanifest">
-    <link rel="icon" href="./icon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./styles.css">
-    <title>Altgrepi — مساحة منشوراتك</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111827" />
+    <meta name="description" content="تطبيق عربي يعمل دون اتصال للإجابة من ملفات PDF." />
+    <link rel="manifest" href="/altgrepi/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/altgrepi/icon.svg" />
+    <title>Altgrepi PDF AI</title>
   </head>
   <body>
-    <main class="app-shell">
-      <header class="topbar">
-        <a class="brand" href="./" aria-label="Altgrepi — الرئيسية">
-          <span class="brand-mark" aria-hidden="true">A</span>
-          <span>altgrepi</span>
-        </a>
-        <span class="local-badge"><span aria-hidden="true"></span> محفوظ على جهازك</span>
-      </header>
-
-      <section class="intro" aria-labelledby="page-title">
-        <p class="eyebrow">مساحة واحدة لأفكارك</p>
-        <h1 id="page-title">اكتبها مرة، وشاركها بطريقتك.</h1>
-        <p class="intro-copy">جهّز منشورك، حدّد المنصات التي تقصدها، ثم احفظه أو شاركه من هاتفك.</p>
-      </section>
-
-      <div id="status" class="status" role="status" aria-live="polite"></div>
-
-      <section class="composer card" aria-labelledby="composer-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">مسودة جديدة</p>
-            <h2 id="composer-title">ما الذي تريد نشره؟</h2>
-          </div>
-          <span class="step-number">01</span>
-        </div>
-
-        <label class="sr-only" for="post-text">نص المنشور</label>
-        <textarea id="post-text" maxlength="5000" placeholder="اكتب فكرتك هنا..."></textarea>
-        <div class="editor-meta">
-          <span>يمكنك تعديل النص قبل مشاركته في كل منصة.</span>
-          <span id="char-count">0 / 5000</span>
-        </div>
-
-        <div class="platform-heading">
-          <h3>أين تريد مشاركته؟</h3>
-          <span>اختيارك للتنظيم فقط</span>
-        </div>
-        <div id="platforms" class="platform-grid" aria-label="المنصات"></div>
-
-        <div class="actions">
-          <button id="save-button" class="button button-primary" type="button">
-            <span aria-hidden="true">＋</span> حفظ كمسودة
-          </button>
-          <button id="share-button" class="button button-secondary" type="button">
-            <span aria-hidden="true">↗</span> مشاركة من الهاتف
-          </button>
-        </div>
-        <p class="fine-print">المشاركة هنا تفتح قائمة المشاركة في جهازك؛ لا تنشر تلقائيًا على الحسابات.</p>
-      </section>
-
-      <section class="drafts-section" aria-labelledby="drafts-title">
-        <div class="section-heading drafts-heading">
-          <div>
-            <p class="eyebrow">مسوداتك</p>
-            <h2 id="drafts-title">أفكار محفوظة</h2>
-          </div>
-          <span id="draft-count" class="draft-count">0</span>
-        </div>
-        <div id="draft-list" class="draft-list"></div>
-      </section>
-
-      <footer>
-        <p>نسخة أولية مجانية — لا تطلب بيانات دخول حساباتك.</p>
-        <p>النشر الآلي يحتاج ربطًا رسميًا وموافقة كل منصة.</p>
-      </footer>
-    </main>
-    <script src="./app.js" defer></script>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
